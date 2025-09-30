@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: memcached123
+spec:
+  containers:
+  - name: memcached
+    image: memcached:latest
+    ports:
+    - containerPort: 11211
+

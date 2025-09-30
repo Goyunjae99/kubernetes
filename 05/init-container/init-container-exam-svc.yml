@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: init-container-exam-svc
+spec:
+  selector:
+    app: init-container-exam
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 80
+
